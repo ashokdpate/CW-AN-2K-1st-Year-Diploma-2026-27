@@ -1,4 +1,4 @@
-# 📘 SBNM Polytechnic CW-2nd-Yr-Diploma-2026-27 
+# 📘 SBNM Polytechnic CW-AN-2K-1stYear-Diploma-2026-27 
 # 📘 Daily Lecture Notes and Codeing Problem.
 
 Welcome to the **CW-AN-2K-1stYear-Diploma-2026-27** repository.
